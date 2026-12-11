@@ -1,0 +1,20 @@
+{
+  "name": "ucxx_cu13",
+  "package": "ucxx-cu13",
+  "version": "1.0.0",
+  "title": "مكتبة ucxx_cu13 للغة APL",
+  "description": "مكتبة ucxx للغة APL. كلمات عربية للغة APL تلف حزمة ucxx.",
+  "entry": "ucxx_cu13_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ucxx-cu13"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ucxx_cu13"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ucxx_cu13"
+}
